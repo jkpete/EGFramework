@@ -120,7 +120,7 @@ namespace EGFramework
             
             keySet = keySet.TrimEnd(',');
             keySetParam = keySetParam.TrimEnd(',');
-            int count = Connection.Execute(@"insert " + dataKey + "(" + keySet + ") values(" + keySetParam + ")", data);
+            int count = Connection.Execute(@"insert into " + dataKey + "(" + keySet + ") values(" + keySetParam + ")", data);
             //EG.Print("count:" + count);
         }
         
@@ -148,7 +148,7 @@ namespace EGFramework
 
             keySet = keySet.TrimEnd(',');
             keySetParam = keySetParam.TrimEnd(',');
-            string sql = @"insert " + dataKey + "(" + keySet + ") values(" + keySetParam + ")";
+            string sql = @"insert into " + dataKey + "(" + keySet + ") values(" + keySetParam + ")";
             EG.Print("sql:" + sql);
             int count = Connection.Execute(sql, data);
             //EG.Print("count:" + count);
